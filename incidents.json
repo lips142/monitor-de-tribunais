@@ -1,18 +1,6 @@
 [
   {
     "ts": "28/10/2026, 20:42 (Brasília)",
-    "t": "JFSE",
-    "s": "PJe 1.x",
-    "event": "Ficou instável (HTTP sem resposta)"
-  },
-  {
-    "ts": "28/10/2026, 20:42 (Brasília)",
-    "t": "TJAC",
-    "s": "eSAJ",
-    "event": "Ficou instável (HTTP sem resposta)"
-  },
-  {
-    "ts": "28/10/2026, 20:42 (Brasília)",
     "t": "TJAL",
     "s": "eSAJ",
     "event": "Ficou instável (HTTP sem resposta)"
@@ -2998,5 +2986,17 @@
     "t": "TJSP",
     "s": "eSAJ",
     "event": "Caiu (HTTP ?) — checagem direta ao tribunal"
+  },
+  {
+    "ts": "29/11/2026, 14:14 (Brasília)",
+    "t": "TJAM",
+    "s": "Projudi",
+    "event": "Caiu (HTTP ?) — checagem direta ao tribunal"
+  },
+  {
+    "ts": "29/11/2026, 14:14 (Brasília)",
+    "t": "TJBA",
+    "s": "Projudi",
+    "event": "Ficou instável (HTTP sem resposta)"
   }
 ]

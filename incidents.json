@@ -1,12 +1,6 @@
 [
   {
     "ts": "29/10/2026, 00:03 (Brasília)",
-    "t": "JFES",
-    "s": "eproc",
-    "event": "Voltou ao normal (HTTP 200)"
-  },
-  {
-    "ts": "29/10/2026, 00:03 (Brasília)",
     "t": "JFPB",
     "s": "PJe 1.x",
     "event": "Voltou ao normal (HTTP 200)"
@@ -2998,5 +2992,11 @@
     "t": "TJGO",
     "s": "Projudi",
     "event": "Ficou instável (HTTP 200)"
+  },
+  {
+    "ts": "01/12/2026, 04:22 (Brasília)",
+    "t": "TJPR",
+    "s": "Projudi",
+    "event": "Caiu (HTTP ?) — checagem direta ao tribunal"
   }
 ]

@@ -1,18 +1,6 @@
 [
   {
     "ts": "29/10/2026, 00:03 (Brasília)",
-    "t": "JFPB",
-    "s": "PJe 1.x",
-    "event": "Voltou ao normal (HTTP 200)"
-  },
-  {
-    "ts": "29/10/2026, 00:03 (Brasília)",
-    "t": "JFPE",
-    "s": "PJe 1.x",
-    "event": "Voltou ao normal (HTTP 200)"
-  },
-  {
-    "ts": "29/10/2026, 00:03 (Brasília)",
     "t": "JFRN",
     "s": "PJe 1.x",
     "event": "Voltou ao normal (HTTP 200)"
@@ -2998,5 +2986,17 @@
     "t": "TJPR",
     "s": "Projudi",
     "event": "Caiu (HTTP ?) — checagem direta ao tribunal"
+  },
+  {
+    "ts": "02/12/2026, 02:05 (Brasília)",
+    "t": "TJAM",
+    "s": "Projudi",
+    "event": "Voltou ao normal (HTTP 200)"
+  },
+  {
+    "ts": "02/12/2026, 02:05 (Brasília)",
+    "t": "TJBA",
+    "s": "Projudi",
+    "event": "Voltou ao normal (HTTP 200)"
   }
 ]

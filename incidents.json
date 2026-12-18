@@ -1,65 +1,5 @@
 [
   {
-    "ts": "12/11/2026, 01:31 (Brasília)",
-    "t": "TJAM",
-    "s": "Projudi",
-    "event": "Caiu (HTTP ?) — checagem direta ao tribunal"
-  },
-  {
-    "ts": "12/11/2026, 01:31 (Brasília)",
-    "t": "TRF2",
-    "s": "eproc",
-    "event": "Caiu (HTTP ?) — checagem direta ao tribunal"
-  },
-  {
-    "ts": "12/11/2026, 10:21 (Brasília)",
-    "t": "JFES",
-    "s": "eproc",
-    "event": "Voltou ao normal (HTTP 200)"
-  },
-  {
-    "ts": "12/11/2026, 10:21 (Brasília)",
-    "t": "TJBA",
-    "s": "Projudi",
-    "event": "Ficou instável (HTTP sem resposta)"
-  },
-  {
-    "ts": "12/11/2026, 10:21 (Brasília)",
-    "t": "TJCE",
-    "s": "eSAJ",
-    "event": "Ficou instável (HTTP sem resposta)"
-  },
-  {
-    "ts": "12/11/2026, 10:21 (Brasília)",
-    "t": "TJCE",
-    "s": "PJe",
-    "event": "Ficou instável (HTTP sem resposta)"
-  },
-  {
-    "ts": "12/11/2026, 10:21 (Brasília)",
-    "t": "TJGO",
-    "s": "Projudi",
-    "event": "Ficou instável (HTTP sem resposta)"
-  },
-  {
-    "ts": "12/11/2026, 10:21 (Brasília)",
-    "t": "TJSP",
-    "s": "eSAJ",
-    "event": "Caiu (HTTP ?) — checagem direta ao tribunal"
-  },
-  {
-    "ts": "12/11/2026, 18:10 (Brasília)",
-    "t": "TJBA",
-    "s": "Projudi",
-    "event": "Voltou ao normal (HTTP 200)"
-  },
-  {
-    "ts": "12/11/2026, 18:10 (Brasília)",
-    "t": "TJCE",
-    "s": "eSAJ",
-    "event": "Voltou ao normal (HTTP 200)"
-  },
-  {
     "ts": "12/11/2026, 18:10 (Brasília)",
     "t": "TJCE",
     "s": "PJe",
@@ -2998,5 +2938,65 @@
     "t": "TJMG",
     "s": "eproc",
     "event": "Caiu (HTTP ?) — checagem direta ao tribunal"
+  },
+  {
+    "ts": "18/12/2026, 20:57 (Brasília)",
+    "t": "JFAL",
+    "s": "PJe 1.x",
+    "event": "Caiu (HTTP ?) — checagem direta ao tribunal"
+  },
+  {
+    "ts": "18/12/2026, 20:57 (Brasília)",
+    "t": "JFCE",
+    "s": "PJe 1.x",
+    "event": "Caiu (HTTP ?) — checagem direta ao tribunal"
+  },
+  {
+    "ts": "18/12/2026, 20:57 (Brasília)",
+    "t": "JFPB",
+    "s": "PJe 1.x",
+    "event": "Caiu (HTTP ?) — checagem direta ao tribunal"
+  },
+  {
+    "ts": "18/12/2026, 20:57 (Brasília)",
+    "t": "JFPE",
+    "s": "PJe 1.x",
+    "event": "Caiu (HTTP ?) — checagem direta ao tribunal"
+  },
+  {
+    "ts": "18/12/2026, 20:57 (Brasília)",
+    "t": "JFRN",
+    "s": "PJe 1.x",
+    "event": "Caiu (HTTP ?) — checagem direta ao tribunal"
+  },
+  {
+    "ts": "18/12/2026, 20:57 (Brasília)",
+    "t": "JFSE",
+    "s": "PJe 1.x",
+    "event": "Caiu (HTTP ?) — checagem direta ao tribunal"
+  },
+  {
+    "ts": "18/12/2026, 20:57 (Brasília)",
+    "t": "TJAC",
+    "s": "eSAJ",
+    "event": "Ficou instável (HTTP 200)"
+  },
+  {
+    "ts": "18/12/2026, 20:57 (Brasília)",
+    "t": "TJCE",
+    "s": "eSAJ",
+    "event": "Ficou instável (HTTP 200)"
+  },
+  {
+    "ts": "18/12/2026, 20:57 (Brasília)",
+    "t": "TJCE",
+    "s": "PJe",
+    "event": "Ficou instável (HTTP 200)"
+  },
+  {
+    "ts": "18/12/2026, 20:57 (Brasília)",
+    "t": "TJGO",
+    "s": "Projudi",
+    "event": "Ficou instável (HTTP 200)"
   }
 ]

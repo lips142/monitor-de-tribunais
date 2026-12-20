@@ -1,11 +1,5 @@
 [
   {
-    "ts": "13/11/2026, 20:58 (Brasília)",
-    "t": "TRF2",
-    "s": "eproc",
-    "event": "Caiu (HTTP ?) — checagem direta ao tribunal"
-  },
-  {
     "ts": "14/11/2026, 01:39 (Brasília)",
     "t": "JFPB",
     "s": "PJe 1.x",
@@ -2997,6 +2991,12 @@
     "ts": "19/12/2026, 22:29 (Brasília)",
     "t": "TJMG",
     "s": "eproc",
+    "event": "Ficou instável (HTTP 200)"
+  },
+  {
+    "ts": "20/12/2026, 04:14 (Brasília)",
+    "t": "TJBA",
+    "s": "Projudi",
     "event": "Ficou instável (HTTP 200)"
   }
 ]

@@ -1,17 +1,5 @@
 [
   {
-    "ts": "15/11/2026, 12:55 (Brasília)",
-    "t": "TJMG",
-    "s": "eproc",
-    "event": "Ficou instável (HTTP 200)"
-  },
-  {
-    "ts": "15/11/2026, 12:55 (Brasília)",
-    "t": "TJSP",
-    "s": "eSAJ",
-    "event": "Caiu (HTTP ?) — checagem direta ao tribunal"
-  },
-  {
     "ts": "15/11/2026, 17:38 (Brasília)",
     "t": "TJAC",
     "s": "eSAJ",
@@ -2997,6 +2985,18 @@
     "ts": "21/12/2026, 13:22 (Brasília)",
     "t": "TJBA",
     "s": "Projudi",
+    "event": "Ficou instável (HTTP 200)"
+  },
+  {
+    "ts": "22/12/2026, 01:32 (Brasília)",
+    "t": "TJAC",
+    "s": "eSAJ",
+    "event": "Ficou instável (HTTP sem resposta)"
+  },
+  {
+    "ts": "22/12/2026, 01:32 (Brasília)",
+    "t": "TJAL",
+    "s": "eSAJ",
     "event": "Ficou instável (HTTP 200)"
   }
 ]

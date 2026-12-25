@@ -1,47 +1,5 @@
 [
   {
-    "ts": "18/11/2026, 21:48 (Brasília)",
-    "t": "TRT3",
-    "s": "PJe",
-    "event": "Ficou instável (HTTP 200)"
-  },
-  {
-    "ts": "19/11/2026, 05:04 (Brasília)",
-    "t": "JFPB",
-    "s": "PJe 1.x",
-    "event": "Ficou instável (HTTP 200)"
-  },
-  {
-    "ts": "19/11/2026, 05:04 (Brasília)",
-    "t": "TJBA",
-    "s": "Projudi",
-    "event": "Ficou instável (HTTP 200)"
-  },
-  {
-    "ts": "19/11/2026, 05:04 (Brasília)",
-    "t": "TJCE",
-    "s": "eSAJ",
-    "event": "Ficou instável (HTTP sem resposta)"
-  },
-  {
-    "ts": "19/11/2026, 05:04 (Brasília)",
-    "t": "TJCE",
-    "s": "PJe",
-    "event": "Ficou instável (HTTP sem resposta)"
-  },
-  {
-    "ts": "19/11/2026, 05:04 (Brasília)",
-    "t": "TJGO",
-    "s": "Projudi",
-    "event": "Ficou instável (HTTP sem resposta)"
-  },
-  {
-    "ts": "19/11/2026, 05:04 (Brasília)",
-    "t": "TJMG",
-    "s": "eproc",
-    "event": "Ficou instável (HTTP sem resposta)"
-  },
-  {
     "ts": "19/11/2026, 14:46 (Brasília)",
     "t": "JFPB",
     "s": "PJe 1.x",
@@ -2997,6 +2955,48 @@
     "ts": "25/12/2026, 13:54 (Brasília)",
     "t": "TJSP",
     "s": "eSAJ",
+    "event": "Ficou instável (HTTP 200)"
+  },
+  {
+    "ts": "25/12/2026, 18:43 (Brasília)",
+    "t": "TJAC",
+    "s": "eSAJ",
+    "event": "Ficou instável (HTTP sem resposta)"
+  },
+  {
+    "ts": "25/12/2026, 18:43 (Brasília)",
+    "t": "TJAL",
+    "s": "eSAJ",
+    "event": "Voltou ao normal (HTTP 200)"
+  },
+  {
+    "ts": "25/12/2026, 18:43 (Brasília)",
+    "t": "TJAM",
+    "s": "Projudi",
+    "event": "Ficou instável (HTTP 200)"
+  },
+  {
+    "ts": "25/12/2026, 18:43 (Brasília)",
+    "t": "TJBA",
+    "s": "Projudi",
+    "event": "Ficou instável (HTTP 200)"
+  },
+  {
+    "ts": "25/12/2026, 18:43 (Brasília)",
+    "t": "TJCE",
+    "s": "PJe",
+    "event": "Ficou instável (HTTP 200)"
+  },
+  {
+    "ts": "25/12/2026, 18:43 (Brasília)",
+    "t": "TJGO",
+    "s": "Projudi",
+    "event": "Ficou instável (HTTP 200)"
+  },
+  {
+    "ts": "25/12/2026, 18:43 (Brasília)",
+    "t": "TJMG",
+    "s": "eproc",
     "event": "Ficou instável (HTTP 200)"
   }
 ]

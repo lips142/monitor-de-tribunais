@@ -1,35 +1,5 @@
 [
   {
-    "ts": "23/11/2026, 12:28 (Brasília)",
-    "t": "TRF6",
-    "s": "eproc",
-    "event": "Caiu (HTTP ?) — checagem direta ao tribunal"
-  },
-  {
-    "ts": "23/11/2026, 12:28 (Brasília)",
-    "t": "TRT3",
-    "s": "PJe",
-    "event": "Caiu (HTTP ?) — checagem direta ao tribunal"
-  },
-  {
-    "ts": "23/11/2026, 23:39 (Brasília)",
-    "t": "JFPE",
-    "s": "PJe 1.x",
-    "event": "Voltou ao normal (HTTP 200)"
-  },
-  {
-    "ts": "23/11/2026, 23:39 (Brasília)",
-    "t": "JFPR",
-    "s": "eproc",
-    "event": "Caiu (HTTP ?) — checagem direta ao tribunal"
-  },
-  {
-    "ts": "23/11/2026, 23:39 (Brasília)",
-    "t": "JFRS",
-    "s": "eproc",
-    "event": "Caiu (HTTP ?) — checagem direta ao tribunal"
-  },
-  {
     "ts": "23/11/2026, 23:39 (Brasília)",
     "t": "JFSC",
     "s": "eproc",
@@ -2996,6 +2966,36 @@
   {
     "ts": "28/12/2026, 16:32 (Brasília)",
     "t": "TJAM",
+    "s": "Projudi",
+    "event": "Voltou ao normal (HTTP 200)"
+  },
+  {
+    "ts": "28/12/2026, 23:39 (Brasília)",
+    "t": "JFPR",
+    "s": "eproc",
+    "event": "Caiu (HTTP ?) — checagem direta ao tribunal"
+  },
+  {
+    "ts": "28/12/2026, 23:39 (Brasília)",
+    "t": "JFRS",
+    "s": "eproc",
+    "event": "Caiu (HTTP ?) — checagem direta ao tribunal"
+  },
+  {
+    "ts": "28/12/2026, 23:39 (Brasília)",
+    "t": "JFSC",
+    "s": "eproc",
+    "event": "Caiu (HTTP ?) — checagem direta ao tribunal"
+  },
+  {
+    "ts": "28/12/2026, 23:39 (Brasília)",
+    "t": "TJAM",
+    "s": "Projudi",
+    "event": "Ficou instável (HTTP sem resposta)"
+  },
+  {
+    "ts": "28/12/2026, 23:39 (Brasília)",
+    "t": "TJBA",
     "s": "Projudi",
     "event": "Voltou ao normal (HTTP 200)"
   }

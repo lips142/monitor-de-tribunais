@@ -1,12 +1,6 @@
 [
   {
     "ts": "26/11/2026, 05:58 (Brasília)",
-    "t": "TJGO",
-    "s": "Projudi",
-    "event": "Ficou instável (HTTP 200)"
-  },
-  {
-    "ts": "26/11/2026, 05:58 (Brasília)",
     "t": "TJSP",
     "s": "eSAJ",
     "event": "Caiu (HTTP ?) — checagem direta ao tribunal"
@@ -2998,5 +2992,11 @@
     "t": "TJMG",
     "s": "eproc",
     "event": "Ficou instável (HTTP sem resposta)"
+  },
+  {
+    "ts": "30/12/2026, 21:47 (Brasília)",
+    "t": "TJAC",
+    "s": "eSAJ",
+    "event": "Voltou ao normal (HTTP 200)"
   }
 ]

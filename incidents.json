@@ -1,12 +1,6 @@
 [
   {
     "ts": "26/11/2026, 05:58 (Brasília)",
-    "t": "TJSP",
-    "s": "eSAJ",
-    "event": "Caiu (HTTP ?) — checagem direta ao tribunal"
-  },
-  {
-    "ts": "26/11/2026, 05:58 (Brasília)",
     "t": "TRF2",
     "s": "eproc",
     "event": "Caiu (HTTP ?) — checagem direta ao tribunal"
@@ -2998,5 +2992,11 @@
     "t": "TJAC",
     "s": "eSAJ",
     "event": "Voltou ao normal (HTTP 200)"
+  },
+  {
+    "ts": "31/12/2026, 04:30 (Brasília)",
+    "t": "TJAC",
+    "s": "eSAJ",
+    "event": "Ficou instável (HTTP sem resposta)"
   }
 ]

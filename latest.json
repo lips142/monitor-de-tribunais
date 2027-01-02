@@ -1,5 +1,5 @@
 {
-  "checkedAt": "01/01/2027, 21:19 (Brasília)",
+  "checkedAt": "02/01/2027, 04:17 (Brasília)",
   "statuses": [
     {
       "t": "JFAL",
@@ -7,8 +7,8 @@
       "opStatus": "indisponivel",
       "opCode": null,
       "opMs": null,
-      "opCheckedAt": "01/01/2027, 21:19 (Brasília)",
-      "errStreak": 59
+      "opCheckedAt": "02/01/2027, 04:17 (Brasília)",
+      "errStreak": 60
     },
     {
       "t": "JFCE",
@@ -16,16 +16,16 @@
       "opStatus": "indisponivel",
       "opCode": null,
       "opMs": null,
-      "opCheckedAt": "01/01/2027, 21:19 (Brasília)",
-      "errStreak": 59
+      "opCheckedAt": "02/01/2027, 04:17 (Brasília)",
+      "errStreak": 60
     },
     {
       "t": "JFES",
       "s": "eproc",
       "opStatus": "online",
       "opCode": 200,
-      "opMs": 1491,
-      "opCheckedAt": "01/01/2027, 21:19 (Brasília)",
+      "opMs": 1890,
+      "opCheckedAt": "02/01/2027, 04:17 (Brasília)",
       "errStreak": 0
     },
     {
@@ -34,8 +34,8 @@
       "opStatus": "indisponivel",
       "opCode": null,
       "opMs": null,
-      "opCheckedAt": "01/01/2027, 21:19 (Brasília)",
-      "errStreak": 59
+      "opCheckedAt": "02/01/2027, 04:17 (Brasília)",
+      "errStreak": 60
     },
     {
       "t": "JFPE",
@@ -43,16 +43,16 @@
       "opStatus": "indisponivel",
       "opCode": null,
       "opMs": null,
-      "opCheckedAt": "01/01/2027, 21:19 (Brasília)",
-      "errStreak": 59
+      "opCheckedAt": "02/01/2027, 04:17 (Brasília)",
+      "errStreak": 60
     },
     {
       "t": "JFPR",
       "s": "eproc",
       "opStatus": "online",
       "opCode": 200,
-      "opMs": 1563,
-      "opCheckedAt": "01/01/2027, 21:19 (Brasília)",
+      "opMs": 2004,
+      "opCheckedAt": "02/01/2027, 04:17 (Brasília)",
       "errStreak": 0
     },
     {
@@ -60,8 +60,8 @@
       "s": "eproc",
       "opStatus": "online",
       "opCode": 200,
-      "opMs": 1680,
-      "opCheckedAt": "01/01/2027, 21:19 (Brasília)",
+      "opMs": 2148,
+      "opCheckedAt": "02/01/2027, 04:17 (Brasília)",
       "errStreak": 0
     },
     {
@@ -70,16 +70,16 @@
       "opStatus": "indisponivel",
       "opCode": null,
       "opMs": null,
-      "opCheckedAt": "01/01/2027, 21:19 (Brasília)",
-      "errStreak": 59
+      "opCheckedAt": "02/01/2027, 04:17 (Brasília)",
+      "errStreak": 60
     },
     {
       "t": "JFRS",
       "s": "eproc",
       "opStatus": "online",
       "opCode": 200,
-      "opMs": 1851,
-      "opCheckedAt": "01/01/2027, 21:19 (Brasília)",
+      "opMs": 2406,
+      "opCheckedAt": "02/01/2027, 04:17 (Brasília)",
       "errStreak": 0
     },
     {
@@ -87,8 +87,8 @@
       "s": "eproc",
       "opStatus": "online",
       "opCode": 200,
-      "opMs": 2130,
-      "opCheckedAt": "01/01/2027, 21:19 (Brasília)",
+      "opMs": 2621,
+      "opCheckedAt": "02/01/2027, 04:17 (Brasília)",
       "errStreak": 0
     },
     {
@@ -97,25 +97,25 @@
       "opStatus": "indisponivel",
       "opCode": null,
       "opMs": null,
-      "opCheckedAt": "01/01/2027, 21:19 (Brasília)",
-      "errStreak": 59
+      "opCheckedAt": "02/01/2027, 04:17 (Brasília)",
+      "errStreak": 60
     },
     {
       "t": "TJAC",
       "s": "eSAJ",
-      "opStatus": "instavel",
+      "opStatus": "indisponivel",
       "opCode": null,
       "opMs": null,
-      "opCheckedAt": "01/01/2027, 21:19 (Brasília)",
-      "errStreak": 1
+      "opCheckedAt": "02/01/2027, 04:17 (Brasília)",
+      "errStreak": 2
     },
     {
       "t": "TJAL",
       "s": "eSAJ",
       "opStatus": "online",
       "opCode": 200,
-      "opMs": 2215,
-      "opCheckedAt": "01/01/2027, 21:19 (Brasília)",
+      "opMs": 2923,
+      "opCheckedAt": "02/01/2027, 04:17 (Brasília)",
       "errStreak": 0
     },
     {
@@ -124,8 +124,8 @@
       "opStatus": "indisponivel",
       "opCode": null,
       "opMs": null,
-      "opCheckedAt": "01/01/2027, 21:19 (Brasília)",
-      "errStreak": 306
+      "opCheckedAt": "02/01/2027, 04:17 (Brasília)",
+      "errStreak": 307
     },
     {
       "t": "TJAM",
@@ -133,16 +133,16 @@
       "opStatus": "indisponivel",
       "opCode": null,
       "opMs": null,
-      "opCheckedAt": "01/01/2027, 21:19 (Brasília)",
-      "errStreak": 3
+      "opCheckedAt": "02/01/2027, 04:17 (Brasília)",
+      "errStreak": 4
     },
     {
       "t": "TJAP",
       "s": "PJe",
       "opStatus": "nao-verificavel",
       "opCode": 403,
-      "opMs": 2866,
-      "opCheckedAt": "01/01/2027, 21:19 (Brasília)",
+      "opMs": 4275,
+      "opCheckedAt": "02/01/2027, 04:17 (Brasília)",
       "errStreak": 0
     },
     {
@@ -151,7 +151,7 @@
       "opStatus": "nao-verificavel",
       "opCode": null,
       "opMs": null,
-      "opCheckedAt": "01/01/2027, 21:19 (Brasília)",
+      "opCheckedAt": "02/01/2027, 04:17 (Brasília)",
       "errStreak": 0
     },
     {
@@ -159,8 +159,8 @@
       "s": "Projudi",
       "opStatus": "online",
       "opCode": 200,
-      "opMs": 3788,
-      "opCheckedAt": "01/01/2027, 21:19 (Brasília)",
+      "opMs": 5089,
+      "opCheckedAt": "02/01/2027, 04:17 (Brasília)",
       "errStreak": 0
     },
     {
@@ -168,8 +168,8 @@
       "s": "eSAJ",
       "opStatus": "online",
       "opCode": 200,
-      "opMs": 3971,
-      "opCheckedAt": "01/01/2027, 21:19 (Brasília)",
+      "opMs": 5321,
+      "opCheckedAt": "02/01/2027, 04:17 (Brasília)",
       "errStreak": 0
     },
     {
@@ -177,8 +177,8 @@
       "s": "PJe",
       "opStatus": "online",
       "opCode": 200,
-      "opMs": 4204,
-      "opCheckedAt": "01/01/2027, 21:19 (Brasília)",
+      "opMs": 5671,
+      "opCheckedAt": "02/01/2027, 04:17 (Brasília)",
       "errStreak": 0
     },
     {
@@ -187,7 +187,7 @@
       "opStatus": "nao-verificavel",
       "opCode": null,
       "opMs": null,
-      "opCheckedAt": "01/01/2027, 21:19 (Brasília)",
+      "opCheckedAt": "02/01/2027, 04:17 (Brasília)",
       "errStreak": 0
     },
     {
@@ -195,8 +195,8 @@
       "s": "PJe",
       "opStatus": "nao-verificavel",
       "opCode": 403,
-      "opMs": 3678,
-      "opCheckedAt": "01/01/2027, 21:19 (Brasília)",
+      "opMs": 5028,
+      "opCheckedAt": "02/01/2027, 04:17 (Brasília)",
       "errStreak": 0
     },
     {
@@ -204,8 +204,8 @@
       "s": "Projudi",
       "opStatus": "online",
       "opCode": 200,
-      "opMs": 4234,
-      "opCheckedAt": "01/01/2027, 21:19 (Brasília)",
+      "opMs": 5747,
+      "opCheckedAt": "02/01/2027, 04:17 (Brasília)",
       "errStreak": 0
     },
     {
@@ -214,7 +214,7 @@
       "opStatus": "nao-verificavel",
       "opCode": null,
       "opMs": null,
-      "opCheckedAt": "01/01/2027, 21:19 (Brasília)",
+      "opCheckedAt": "02/01/2027, 04:17 (Brasília)",
       "errStreak": 0
     },
     {
@@ -223,16 +223,16 @@
       "opStatus": "nao-verificavel",
       "opCode": null,
       "opMs": null,
-      "opCheckedAt": "01/01/2027, 21:19 (Brasília)",
+      "opCheckedAt": "02/01/2027, 04:17 (Brasília)",
       "errStreak": 0
     },
     {
       "t": "TJMG",
       "s": "eproc",
-      "opStatus": "online",
+      "opStatus": "instavel",
       "opCode": 200,
-      "opMs": 4673,
-      "opCheckedAt": "01/01/2027, 21:19 (Brasília)",
+      "opMs": 6139,
+      "opCheckedAt": "02/01/2027, 04:17 (Brasília)",
       "errStreak": 0
     },
     {
@@ -241,7 +241,7 @@
       "opStatus": "nao-verificavel",
       "opCode": null,
       "opMs": null,
-      "opCheckedAt": "01/01/2027, 21:19 (Brasília)",
+      "opCheckedAt": "02/01/2027, 04:17 (Brasília)",
       "errStreak": 0
     },
     {
@@ -250,8 +250,8 @@
       "opStatus": "indisponivel",
       "opCode": null,
       "opMs": null,
-      "opCheckedAt": "01/01/2027, 21:19 (Brasília)",
-      "errStreak": 401
+      "opCheckedAt": "02/01/2027, 04:17 (Brasília)",
+      "errStreak": 402
     },
     {
       "t": "TJPA",
@@ -259,7 +259,7 @@
       "opStatus": "nao-verificavel",
       "opCode": null,
       "opMs": null,
-      "opCheckedAt": "01/01/2027, 21:19 (Brasília)",
+      "opCheckedAt": "02/01/2027, 04:17 (Brasília)",
       "errStreak": 0
     },
     {
@@ -268,7 +268,7 @@
       "opStatus": "nao-verificavel",
       "opCode": null,
       "opMs": null,
-      "opCheckedAt": "01/01/2027, 21:19 (Brasília)",
+      "opCheckedAt": "02/01/2027, 04:17 (Brasília)",
       "errStreak": 0
     },
     {
@@ -277,7 +277,7 @@
       "opStatus": "nao-verificavel",
       "opCode": null,
       "opMs": null,
-      "opCheckedAt": "01/01/2027, 21:19 (Brasília)",
+      "opCheckedAt": "02/01/2027, 04:17 (Brasília)",
       "errStreak": 0
     },
     {
@@ -286,16 +286,16 @@
       "opStatus": "nao-verificavel",
       "opCode": null,
       "opMs": null,
-      "opCheckedAt": "01/01/2027, 21:19 (Brasília)",
+      "opCheckedAt": "02/01/2027, 04:17 (Brasília)",
       "errStreak": 0
     },
     {
       "t": "TJPR",
       "s": "Projudi",
-      "opStatus": "online",
+      "opStatus": "instavel",
       "opCode": 200,
-      "opMs": 5345,
-      "opCheckedAt": "01/01/2027, 21:19 (Brasília)",
+      "opMs": 7317,
+      "opCheckedAt": "02/01/2027, 04:17 (Brasília)",
       "errStreak": 0
     },
     {
@@ -304,8 +304,8 @@
       "opStatus": "indisponivel",
       "opCode": null,
       "opMs": null,
-      "opCheckedAt": "01/01/2027, 21:19 (Brasília)",
-      "errStreak": 345
+      "opCheckedAt": "02/01/2027, 04:17 (Brasília)",
+      "errStreak": 346
     },
     {
       "t": "TJRJ",
@@ -313,7 +313,7 @@
       "opStatus": "sem-url",
       "opCode": null,
       "opMs": null,
-      "opCheckedAt": "01/01/2027, 21:19 (Brasília)",
+      "opCheckedAt": "02/01/2027, 04:17 (Brasília)",
       "errStreak": 0
     },
     {
@@ -321,8 +321,8 @@
       "s": "PJe",
       "opStatus": "nao-verificavel",
       "opCode": 403,
-      "opMs": 6503,
-      "opCheckedAt": "01/01/2027, 21:19 (Brasília)",
+      "opMs": 7967,
+      "opCheckedAt": "02/01/2027, 04:17 (Brasília)",
       "errStreak": 0
     },
     {
@@ -331,7 +331,7 @@
       "opStatus": "nao-verificavel",
       "opCode": null,
       "opMs": null,
-      "opCheckedAt": "01/01/2027, 21:19 (Brasília)",
+      "opCheckedAt": "02/01/2027, 04:17 (Brasília)",
       "errStreak": 0
     },
     {
@@ -340,7 +340,7 @@
       "opStatus": "nao-verificavel",
       "opCode": null,
       "opMs": null,
-      "opCheckedAt": "01/01/2027, 21:19 (Brasília)",
+      "opCheckedAt": "02/01/2027, 04:17 (Brasília)",
       "errStreak": 0
     },
     {
@@ -349,17 +349,17 @@
       "opStatus": "nao-verificavel",
       "opCode": null,
       "opMs": null,
-      "opCheckedAt": "01/01/2027, 21:19 (Brasília)",
+      "opCheckedAt": "02/01/2027, 04:17 (Brasília)",
       "errStreak": 0
     },
     {
       "t": "TJSP",
       "s": "eSAJ",
       "opStatus": "instavel",
-      "opCode": 200,
-      "opMs": 6737,
-      "opCheckedAt": "01/01/2027, 21:19 (Brasília)",
-      "errStreak": 0
+      "opCode": null,
+      "opMs": null,
+      "opCheckedAt": "02/01/2027, 04:17 (Brasília)",
+      "errStreak": 1
     },
     {
       "t": "TJSP",
@@ -367,35 +367,35 @@
       "opStatus": "nao-verificavel",
       "opCode": null,
       "opMs": null,
-      "opCheckedAt": "01/01/2027, 21:19 (Brasília)",
+      "opCheckedAt": "02/01/2027, 04:17 (Brasília)",
       "errStreak": 0
     },
     {
       "t": "TJTO",
       "s": "eproc",
       "opStatus": "nao-verificavel",
-      "opCode": 403,
-      "opMs": 6956,
-      "opCheckedAt": "01/01/2027, 21:19 (Brasília)",
+      "opCode": null,
+      "opMs": null,
+      "opCheckedAt": "02/01/2027, 04:17 (Brasília)",
       "errStreak": 0
     },
     {
       "t": "TRF1",
       "s": "PJe",
       "opStatus": "nao-verificavel",
-      "opCode": 403,
-      "opMs": 6608,
-      "opCheckedAt": "01/01/2027, 21:19 (Brasília)",
+      "opCode": null,
+      "opMs": null,
+      "opCheckedAt": "02/01/2027, 04:17 (Brasília)",
       "errStreak": 0
     },
     {
       "t": "TRF2",
       "s": "eproc",
       "opStatus": "instavel",
-      "opCode": 200,
-      "opMs": 7342,
-      "opCheckedAt": "01/01/2027, 21:19 (Brasília)",
-      "errStreak": 0
+      "opCode": null,
+      "opMs": null,
+      "opCheckedAt": "02/01/2027, 04:17 (Brasília)",
+      "errStreak": 1
     },
     {
       "t": "TRF3",
@@ -403,7 +403,7 @@
       "opStatus": "nao-verificavel",
       "opCode": null,
       "opMs": null,
-      "opCheckedAt": "01/01/2027, 21:19 (Brasília)",
+      "opCheckedAt": "02/01/2027, 04:17 (Brasília)",
       "errStreak": 0
     },
     {
@@ -412,7 +412,7 @@
       "opStatus": "nao-verificavel",
       "opCode": null,
       "opMs": null,
-      "opCheckedAt": "01/01/2027, 21:19 (Brasília)",
+      "opCheckedAt": "02/01/2027, 04:17 (Brasília)",
       "errStreak": 0
     },
     {
@@ -421,7 +421,7 @@
       "opStatus": "nao-verificavel",
       "opCode": null,
       "opMs": null,
-      "opCheckedAt": "01/01/2027, 21:19 (Brasília)",
+      "opCheckedAt": "02/01/2027, 04:17 (Brasília)",
       "errStreak": 0
     },
     {
@@ -430,8 +430,8 @@
       "opStatus": "indisponivel",
       "opCode": null,
       "opMs": null,
-      "opCheckedAt": "01/01/2027, 21:19 (Brasília)",
-      "errStreak": 64
+      "opCheckedAt": "02/01/2027, 04:17 (Brasília)",
+      "errStreak": 65
     },
     {
       "t": "TRF6",
@@ -439,61 +439,61 @@
       "opStatus": "indisponivel",
       "opCode": null,
       "opMs": null,
-      "opCheckedAt": "01/01/2027, 21:19 (Brasília)",
-      "errStreak": 412
+      "opCheckedAt": "02/01/2027, 04:17 (Brasília)",
+      "errStreak": 413
     },
     {
       "t": "TRF6",
       "s": "eproc",
       "opStatus": "instavel",
-      "opCode": 200,
-      "opMs": 7950,
-      "opCheckedAt": "01/01/2027, 21:19 (Brasília)",
-      "errStreak": 0
+      "opCode": null,
+      "opMs": null,
+      "opCheckedAt": "02/01/2027, 04:17 (Brasília)",
+      "errStreak": 1
     },
     {
       "t": "TRT1",
       "s": "PJe",
       "opStatus": "nao-verificavel",
-      "opCode": 403,
-      "opMs": 7315,
-      "opCheckedAt": "01/01/2027, 21:19 (Brasília)",
+      "opCode": null,
+      "opMs": null,
+      "opCheckedAt": "02/01/2027, 04:17 (Brasília)",
       "errStreak": 0
     },
     {
       "t": "TRT2",
       "s": "PJe",
       "opStatus": "nao-verificavel",
-      "opCode": 403,
-      "opMs": 7430,
-      "opCheckedAt": "01/01/2027, 21:19 (Brasília)",
+      "opCode": null,
+      "opMs": null,
+      "opCheckedAt": "02/01/2027, 04:17 (Brasília)",
       "errStreak": 0
     },
     {
       "t": "TRT3",
       "s": "PJe",
       "opStatus": "instavel",
-      "opCode": 200,
-      "opMs": 7917,
-      "opCheckedAt": "01/01/2027, 21:19 (Brasília)",
-      "errStreak": 0
+      "opCode": null,
+      "opMs": null,
+      "opCheckedAt": "02/01/2027, 04:17 (Brasília)",
+      "errStreak": 1
     },
     {
       "t": "TRT4",
       "s": "PJe",
       "opStatus": "nao-verificavel",
-      "opCode": 403,
-      "opMs": 7647,
-      "opCheckedAt": "01/01/2027, 21:19 (Brasília)",
+      "opCode": null,
+      "opMs": null,
+      "opCheckedAt": "02/01/2027, 04:17 (Brasília)",
       "errStreak": 0
     },
     {
       "t": "TRT5",
       "s": "PJe",
       "opStatus": "nao-verificavel",
-      "opCode": 403,
-      "opMs": 7739,
-      "opCheckedAt": "01/01/2027, 21:19 (Brasília)",
+      "opCode": null,
+      "opMs": null,
+      "opCheckedAt": "02/01/2027, 04:17 (Brasília)",
       "errStreak": 0
     },
     {
@@ -502,16 +502,16 @@
       "opStatus": "indisponivel",
       "opCode": null,
       "opMs": null,
-      "opCheckedAt": "01/01/2027, 21:19 (Brasília)",
-      "errStreak": 345
+      "opCheckedAt": "02/01/2027, 04:17 (Brasília)",
+      "errStreak": 346
     },
     {
       "t": "TRT7",
       "s": "PJe",
       "opStatus": "nao-verificavel",
-      "opCode": 403,
-      "opMs": 7891,
-      "opCheckedAt": "01/01/2027, 21:19 (Brasília)",
+      "opCode": null,
+      "opMs": null,
+      "opCheckedAt": "02/01/2027, 04:17 (Brasília)",
       "errStreak": 0
     },
     {
@@ -520,7 +520,7 @@
       "opStatus": "nao-verificavel",
       "opCode": null,
       "opMs": null,
-      "opCheckedAt": "01/01/2027, 21:19 (Brasília)",
+      "opCheckedAt": "02/01/2027, 04:17 (Brasília)",
       "errStreak": 0
     },
     {
@@ -529,7 +529,7 @@
       "opStatus": "nao-verificavel",
       "opCode": null,
       "opMs": null,
-      "opCheckedAt": "01/01/2027, 21:19 (Brasília)",
+      "opCheckedAt": "02/01/2027, 04:17 (Brasília)",
       "errStreak": 0
     },
     {
@@ -538,7 +538,7 @@
       "opStatus": "nao-verificavel",
       "opCode": null,
       "opMs": null,
-      "opCheckedAt": "01/01/2027, 21:19 (Brasília)",
+      "opCheckedAt": "02/01/2027, 04:17 (Brasília)",
       "errStreak": 0
     },
     {
@@ -547,8 +547,8 @@
       "opStatus": "indisponivel",
       "opCode": null,
       "opMs": null,
-      "opCheckedAt": "01/01/2027, 21:19 (Brasília)",
-      "errStreak": 345
+      "opCheckedAt": "02/01/2027, 04:17 (Brasília)",
+      "errStreak": 346
     },
     {
       "t": "TRT12",
@@ -556,7 +556,7 @@
       "opStatus": "nao-verificavel",
       "opCode": null,
       "opMs": null,
-      "opCheckedAt": "01/01/2027, 21:19 (Brasília)",
+      "opCheckedAt": "02/01/2027, 04:17 (Brasília)",
       "errStreak": 0
     },
     {
@@ -565,7 +565,7 @@
       "opStatus": "nao-verificavel",
       "opCode": null,
       "opMs": null,
-      "opCheckedAt": "01/01/2027, 21:19 (Brasília)",
+      "opCheckedAt": "02/01/2027, 04:17 (Brasília)",
       "errStreak": 0
     },
     {
@@ -574,7 +574,7 @@
       "opStatus": "nao-verificavel",
       "opCode": null,
       "opMs": null,
-      "opCheckedAt": "01/01/2027, 21:19 (Brasília)",
+      "opCheckedAt": "02/01/2027, 04:17 (Brasília)",
       "errStreak": 0
     },
     {
@@ -583,8 +583,8 @@
       "opStatus": "indisponivel",
       "opCode": null,
       "opMs": null,
-      "opCheckedAt": "01/01/2027, 21:19 (Brasília)",
-      "errStreak": 299
+      "opCheckedAt": "02/01/2027, 04:17 (Brasília)",
+      "errStreak": 300
     },
     {
       "t": "TRT16",
@@ -592,7 +592,7 @@
       "opStatus": "nao-verificavel",
       "opCode": null,
       "opMs": null,
-      "opCheckedAt": "01/01/2027, 21:19 (Brasília)",
+      "opCheckedAt": "02/01/2027, 04:17 (Brasília)",
       "errStreak": 0
     },
     {
@@ -601,7 +601,7 @@
       "opStatus": "nao-verificavel",
       "opCode": null,
       "opMs": null,
-      "opCheckedAt": "01/01/2027, 21:19 (Brasília)",
+      "opCheckedAt": "02/01/2027, 04:17 (Brasília)",
       "errStreak": 0
     },
     {
@@ -610,8 +610,8 @@
       "opStatus": "indisponivel",
       "opCode": null,
       "opMs": null,
-      "opCheckedAt": "01/01/2027, 21:19 (Brasília)",
-      "errStreak": 345
+      "opCheckedAt": "02/01/2027, 04:17 (Brasília)",
+      "errStreak": 346
     },
     {
       "t": "TRT19",
@@ -619,7 +619,7 @@
       "opStatus": "nao-verificavel",
       "opCode": null,
       "opMs": null,
-      "opCheckedAt": "01/01/2027, 21:19 (Brasília)",
+      "opCheckedAt": "02/01/2027, 04:17 (Brasília)",
       "errStreak": 0
     },
     {
@@ -628,7 +628,7 @@
       "opStatus": "nao-verificavel",
       "opCode": null,
       "opMs": null,
-      "opCheckedAt": "01/01/2027, 21:19 (Brasília)",
+      "opCheckedAt": "02/01/2027, 04:17 (Brasília)",
       "errStreak": 0
     },
     {
@@ -637,7 +637,7 @@
       "opStatus": "nao-verificavel",
       "opCode": null,
       "opMs": null,
-      "opCheckedAt": "01/01/2027, 21:19 (Brasília)",
+      "opCheckedAt": "02/01/2027, 04:17 (Brasília)",
       "errStreak": 0
     },
     {
@@ -646,7 +646,7 @@
       "opStatus": "nao-verificavel",
       "opCode": null,
       "opMs": null,
-      "opCheckedAt": "01/01/2027, 21:19 (Brasília)",
+      "opCheckedAt": "02/01/2027, 04:17 (Brasília)",
       "errStreak": 0
     },
     {
@@ -655,7 +655,7 @@
       "opStatus": "nao-verificavel",
       "opCode": null,
       "opMs": null,
-      "opCheckedAt": "01/01/2027, 21:19 (Brasília)",
+      "opCheckedAt": "02/01/2027, 04:17 (Brasília)",
       "errStreak": 0
     },
     {
@@ -664,7 +664,7 @@
       "opStatus": "nao-verificavel",
       "opCode": null,
       "opMs": null,
-      "opCheckedAt": "01/01/2027, 21:19 (Brasília)",
+      "opCheckedAt": "02/01/2027, 04:17 (Brasília)",
       "errStreak": 0
     },
     {
@@ -673,7 +673,7 @@
       "opStatus": "nao-verificavel",
       "opCode": null,
       "opMs": null,
-      "opCheckedAt": "01/01/2027, 21:19 (Brasília)",
+      "opCheckedAt": "02/01/2027, 04:17 (Brasília)",
       "errStreak": 0
     }
   ]
